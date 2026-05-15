@@ -21,7 +21,7 @@ Security-focused developer passionate about **offensive security**, **vulnerabil
 - 🔍 Specialized in **Web & Mobile Application Penetration Testing**
 - 🐍 Advanced Python developer with Django expertise
 - 🎯 CTF competitor and exploit researcher
-- ��� Continuous learner in cybersecurity frameworks (OWASP, MITRE ATT&CK, NIST)
+- 📚 Continuous learner in cybersecurity frameworks (OWASP, MITRE ATT&CK, NIST)
 - 🤝 Open to collaboration on security tools and defensive projects
 
 ---
@@ -95,13 +95,37 @@ Security-focused developer passionate about **offensive security**, **vulnerabil
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Stats & Analytics
 
 <div align="center">
   
-  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bannned-bit&theme=dark&show_icons=true&hide_border=true)
+  ### 📈 GitHub Performance Metrics
   
-  ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bannned-bit&theme=dark&hide_border=true&layout=compact)
+  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bannned-bit&theme=dark&show_icons=true&hide_border=true&count_private=true&include_all_commits=true)
+  
+</div>
+
+<div align="center">
+  
+  ### 🎯 Language Proficiency
+  
+  ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bannned-bit&theme=dark&hide_border=true&layout=compact&langs_count=8)
+  
+</div>
+
+<div align="center">
+  
+  ### 🏆 Contribution Streak
+  
+  ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=bannned-bit&theme=dark&hide_border=true)
+  
+</div>
+
+<div align="center">
+  
+  ### 💡 GitHub Activity Graph
+  
+  ![Activity Graph](https://activity-graph.herokuapp.com/graph?username=bannned-bit&theme=dark&hide_border=true)
   
 </div>
 
