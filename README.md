@@ -50,11 +50,13 @@ Security-focused developer passionate about **offensive security**, **vulnerabil
   
   **Primary Languages & Technologies**
   
-  - 🐍 **Python** - Core development language for security tools and backend applications
-  - 🌐 **JavaScript** - Frontend development and dynamic web interactions
-  - 🎨 **HTML/CSS** - Web interface design and styling
-  - 🔧 **Bash** - Scripting and automation for security assessments
-  - 💾 **SQL** - Database management and queries
+  ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+  ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+  ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+  ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
+  ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
+  ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+  ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
   
 </div>
 
