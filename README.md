@@ -21,7 +21,7 @@ Security-focused developer passionate about **offensive security**, **vulnerabil
 - 🔍 Specialized in **Web & Mobile Application Penetration Testing**
 - 🐍 Advanced Python developer with Django expertise
 - 🎯 CTF competitor and exploit researcher
-- 📚 Continuous learner in cybersecurity frameworks (OWASP, MITRE ATT&CK, NIST)
+- ��� Continuous learner in cybersecurity frameworks (OWASP, MITRE ATT&CK, NIST)
 - 🤝 Open to collaboration on security tools and defensive projects
 
 ---
@@ -29,10 +29,43 @@ Security-focused developer passionate about **offensive security**, **vulnerabil
 ## 💼 Core Competencies
 
 ### 🛡️ Cybersecurity & Pentesting
-✓ Web & Mobile Application Penetration Testing ✓ Network Security & Vulnerability Assessment ✓ CTF (Capture The Flag) & Exploit Writing ✓ Active Directory Security & Misconfigurations ✓ CVE Research & Exploitation Labs ✓ Cyber Threat Intelligence & Incident Response ✓ Social Engineering & Phishing Simulation ✓ OWASP Top 10 | MITRE ATT&CK | NIST Frameworks
+
+<table>
+  <tr>
+    <td width="50%">
+      <h4>Offensive Security</h4>
+      <ul>
+        <li>🎯 Web & Mobile Application Penetration Testing</li>
+        <li>🔍 Network Security & Vulnerability Assessment</li>
+        <li>⚔️ CTF (Capture The Flag) & Exploit Writing</li>
+        <li>🛠️ Active Directory Security & Misconfigurations</li>
+      </ul>
+    </td>
+    <td width="50%">
+      <h4>Research & Defense</h4>
+      <ul>
+        <li>🔬 CVE Research & Exploitation Labs</li>
+        <li>🚨 Cyber Threat Intelligence & Incident Response</li>
+        <li>🎭 Social Engineering & Phishing Simulation</li>
+        <li>📋 OWASP Top 10 | MITRE ATT&CK | NIST</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ### 💻 Development Skills
-🐍 Python (Advanced) ⭐⭐⭐⭐⭐ 🌐 Django (Full-Stack) ⭐⭐⭐⭐⭐ 🔌 REST APIs ⭐⭐⭐⭐ 📱 JavaScript ⭐⭐⭐⭐ 🎨 HTML / CSS ⭐⭐⭐⭐
+
+<div align="center">
+
+| Skill | Proficiency | Badge |
+|-------|-------------|-------|
+| **Python (Advanced)** | ⭐⭐⭐⭐⭐ | ![Python](https://img.shields.io/badge/Advanced-3776AB?style=flat-square&logo=python&logoColor=white) |
+| **Django (Full-Stack)** | ⭐⭐⭐⭐⭐ | ![Django](https://img.shields.io/badge/Advanced-092E20?style=flat-square&logo=django&logoColor=white) |
+| **REST APIs** | ⭐⭐⭐⭐ | ![API](https://img.shields.io/badge/Expert-4CAF50?style=flat-square&logo=fastapi&logoColor=white) |
+| **JavaScript** | ⭐⭐⭐⭐ | ![JavaScript](https://img.shields.io/badge/Expert-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| **HTML / CSS** | ⭐⭐⭐⭐ | ![Frontend](https://img.shields.io/badge/Expert-E34C26?style=flat-square&logo=html5&logoColor=white) |
+
+</div>
 
 ### 🛠️ Tools & Technologies
 
