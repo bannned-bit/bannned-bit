@@ -31,12 +31,8 @@ Security-focused developer passionate about **offensive security**, **vulnerabil
 ### 🛡️ Cybersecurity & Pentesting
 ✓ Web & Mobile Application Penetration Testing ✓ Network Security & Vulnerability Assessment ✓ CTF (Capture The Flag) & Exploit Writing ✓ Active Directory Security & Misconfigurations ✓ CVE Research & Exploitation Labs ✓ Cyber Threat Intelligence & Incident Response ✓ Social Engineering & Phishing Simulation ✓ OWASP Top 10 | MITRE ATT&CK | NIST Frameworks
 
-Code
-
 ### 💻 Development Skills
 🐍 Python (Advanced) ⭐⭐⭐⭐⭐ 🌐 Django (Full-Stack) ⭐⭐⭐⭐⭐ 🔌 REST APIs ⭐⭐⭐⭐ 📱 JavaScript ⭐⭐⭐⭐ 🎨 HTML / CSS ⭐⭐⭐⭐
-
-Code
 
 ### 🛠️ Tools & Technologies
 
@@ -47,6 +43,20 @@ Code
 | **Development** | Git/GitHub, Docker, VS Code, Postman |
 | **Languages** | Python, JavaScript, Bash, SQL |
 | **AI Tools** | OpenRouter, GitHub Copilot, AI Coding Agents |
+
+### 📝 Repository Language Composition
+
+<div align="center">
+  
+  **Primary Languages & Technologies**
+  
+  - 🐍 **Python** - Core development language for security tools and backend applications
+  - 🌐 **JavaScript** - Frontend development and dynamic web interactions
+  - 🎨 **HTML/CSS** - Web interface design and styling
+  - 🔧 **Bash** - Scripting and automation for security assessments
+  - 💾 **SQL** - Database management and queries
+  
+</div>
 
 ---
 
